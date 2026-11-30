@@ -1,0 +1,8 @@
+streamlit>=1.40
+SpeechRecognition>=3.10.4
+deep-translator>=1.11.4
+requests>=2.31
+gTTS>=2.5.1
+python-dotenv>=1.0.1
+# Python 3.13 removed the audioop module that SpeechRecognition's WAV reader uses.
+audioop-lts>=0.2.1; python_version >= "3.13"

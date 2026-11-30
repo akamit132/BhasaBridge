@@ -1,0 +1,13 @@
+services:
+  bhashabridge:
+    build: .
+    image: bhashabridge:latest
+    container_name: bhashabridge
+    ports:
+      - "3000:3000"
+    environment:
+      # All optional. Compose reads a .env file next to this file if you create one.
+      BB_ONLINE_SERVICES: ${BB_ONLINE_SERVICES:-1}
+      BB_MIN_CONFIDENCE: ${BB_MIN_CONFIDENCE:-0.6}
+      BB_MAX_CHARS: ${BB_MAX_CHARS:-500}
+    restart: unless-stopped
